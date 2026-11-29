@@ -1,0 +1,5 @@
+# Align lock, notifications, popups, and menu cards with the Hyprland
+# active-border gradient.
+[hyprland]
+active-border            = "rgba(0a64f5ee) rgba(3b83bdcc) 45deg"
+active-border-foreground = "rgb(0a64f5)"

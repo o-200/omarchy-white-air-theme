@@ -1,6 +1,6 @@
 # omarchy-white-air-theme
 
-A clean, modern, high-contrast light theme built for **Omarchy Linux 4.0.0+**.
+A clean, modern, high-contrast light theme for **Omarchy Linux 4.5+**.
 
 ![White Air Theme Preview](preview.png)
 
@@ -18,13 +18,24 @@ Or switch directly if installed locally:
 omarchy theme set white-air
 ```
 
-## Features
+## How it works
 
-- **Omarchy 4.0.0 Native Specification**: Full `colors.toml` semantic palette with `mode = "light"`, `hyprland_active_border` gradient definitions, and complete ANSI 0-15 light-theme tuning.
-- **Omarchy Shell & Hyprland Lua Integration**: Includes `hyprland.lua` for Hyprland window manager rules, rounded borders, active gradients, and window opacity.
-- **Enhanced Legibility**: Crisp dark slate typography (`#1e293b`) on pure white background (`#ffffff`) with active sky-blue accenting (`#0a64f5`).
-- **Comprehensive App Coverage**:
-  - **Terminal Emulators**: Alacritty, Ghostty, Kitty, Foot
-  - **Code Editors**: VSCode (`vscode-theme.json`), Neovim (`aether.nvim`), Helix
-  - **Desktop Surfaces**: Omarchy Shell, Waybar, Mako, Wofi, Walker, SwayOSD, GTK3/GTK4
-  - **System & Productivity**: Btop, Claude Desktop, Obsidian, Pi UI, Warp Terminal, Vencord
+The theme follows the modern Omarchy theme spec: a single `colors.toml`
+palette drives everything Omarchy generates on theme switch — Alacritty,
+Ghostty, Kitty, Foot, btop, Chromium, Hyprland (window border gradients),
+Neovim, Helix, VS Code, Obsidian, Pi, Claude, Hermes, and the entire
+Omarchy shell (bar, menus, notifications, OSD, lock screen).
+
+Crisp dark slate typography (`#1e293b`) on pure white (`#ffffff`) with a
+sky-blue accent (`#0a64f5`) and a matching active-window border gradient.
+
+Files that carry custom look-and-feel beyond the palette:
+
+- `shell.bar.toml`, `shell.hyprland.toml`, `shell.controls.toml` —
+  per-section shell overrides (translucent white bar, accent hover and
+  focus states, gradient-aligned popup borders). Every other shell
+  surface falls back to the values generated from `colors.toml`.
+- `icons.theme` — `Yaru-blue` file-manager icons to match the accent.
+- `unlock.png` + `preview-unlock.png` — Plymouth unlock screen logo in
+  the accent color; listed under *Appearance → Unlock*.
+- `backgrounds/` — wallpapers shipped with the theme.

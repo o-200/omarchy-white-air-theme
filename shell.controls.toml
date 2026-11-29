@@ -1,18 +1,4 @@
-# Omarchy Shell configuration for White Air theme
-
-[bar]
-background       = "#ffffff"
-background-alpha = 0.85
-text             = "#1e293b"
-active           = "#0a64f5"
-scale-with-font  = true
-size-horizontal  = 30
-size-vertical    = 32
-
-[hyprland]
-active-border            = "rgba(0a64f5ee) rgba(3b83bdcc) 45deg"
-active-border-foreground = "rgb(0a64f5)"
-
+# Interactive control chrome: soft slate idle, accent hover, ink focus.
 [controls]
 normal-color        = "#64748b"
 normal-fill-alpha   = 0.05

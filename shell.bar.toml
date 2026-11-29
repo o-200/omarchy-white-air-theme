@@ -1,0 +1,9 @@
+# Bar: white translucent bar with the accent as the attention color.
+[bar]
+background       = "#ffffff"
+background-alpha = 0.85
+text             = "#1e293b"
+active           = "#0a64f5"
+scale-with-font  = true
+size-horizontal  = 30
+size-vertical    = 32

@@ -1,63 +1,39 @@
-# Mode & Type
+# White Air — light theme for Omarchy 4.5+
+# Everything else (terminals, btop, Chromium, Hyprland, Neovim, Helix, VSCode,
+# Obsidian, Pi, Claude, Hermes, and the whole Omarchy shell) is generated from
+# this palette via /usr/share/omarchy/default/themed/*.tpl.
+
 mode = "light"
-theme_type = "light"
 
-# Accent & Borders
 accent = "#0a64f5"
-active_border_color = "#0a64f5"
-active_tab_background = "#e2e8f0"
-hyprland_active_border = "#0a64f5 #3b83bd 45deg"
-hyprland_inactive_border = "rgba(5983bd33)"
+selection = "#cbd5e1"
+muted = "#94a3b8"
 
-# Base Colors
 background = "#ffffff"
-foreground = "#1e293b"
 dark_background = "#f1f5f9"
 darker_background = "#e2e8f0"
 lighter_background = "#ffffff"
+
+foreground = "#1e293b"
 dark_foreground = "#64748b"
 light_foreground = "#334155"
 bright_foreground = "#0f172a"
 
-# Cursor & Selection
-cursor = "#0a64f5"
-selection = "#cbd5e1"
-selection_background = "#cbd5e1"
-selection_foreground = "#0f172a"
-
-# Semantic Map
 red = "#e11d48"
-bright_red = "#f43f5e"
-green = "#059669"
-bright_green = "#10b981"
 yellow = "#d97706"
-bright_yellow = "#f59e0b"
-blue = "#0a64f5"
-bright_blue = "#2563eb"
-magenta = "#7c3aed"
-bright_magenta = "#8b5cf6"
-cyan = "#0284c7"
-bright_cyan = "#06b6d4"
 orange = "#ea580c"
-purple = "#7c3aed"
-muted = "#94a3b8"
+green = "#059669"
+cyan = "#0284c7"
+blue = "#0a64f5"
+magenta = "#7c3aed"
 
-# Normal colors (ANSI 0-7)
-color0 = "#f1f5f9"
-color1 = "#e11d48"
-color2 = "#059669"
-color3 = "#d97706"
-color4 = "#0a64f5"
-color5 = "#7c3aed"
-color6 = "#0284c7"
-color7 = "#1e293b"
+bright_red = "#f43f5e"
+bright_yellow = "#f59e0b"
+bright_green = "#10b981"
+bright_cyan = "#06b6d4"
+bright_blue = "#2563eb"
+bright_magenta = "#8b5cf6"
 
-# Bright colors (ANSI 8-15)
-color8  = "#94a3b8"
-color9  = "#f43f5e"
-color10 = "#10b981"
-color11 = "#f59e0b"
-color12 = "#2563eb"
-color13 = "#8b5cf6"
-color14 = "#06b6d4"
-color15 = "#0f172a"
+# Hyprland window borders: gradient for active, translucent blue for inactive.
+hyprland_active_border = "#0a64f5 #3b83bd 45deg"
+hyprland_inactive_border = "rgba(5983bd33)"
